@@ -11,14 +11,14 @@ files = {
 ''',
     "gradle.properties": '''org.gradle.jvmargs=-Xmx2G
 minecraft_version=26.2
-loader_version=0.18.4
+loader_version=0.19.3
 fabric_version=0.152.1+26.2
 mod_version=1.0.0
 maven_group=com.example
 archives_base_name=transcendence-enchant
 ''',
     "build.gradle": '''plugins {
-    id 'net.fabricmc.fabric-loom' version '1.20-SNAPSHOT'
+    id 'net.fabricmc.fabric-loom' version '1.17-SNAPSHOT'
     id 'maven-publish'
 }
 version = project.mod_version
